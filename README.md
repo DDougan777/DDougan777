@@ -10,9 +10,9 @@
 
 # Daryl Dougan
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=22&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=740&lines=I+build+agentic+systems+that+ship;SRE+automation+with+real+stakes;Building+hands-on+with+Grok)](https://github.com/DDougan777)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=22&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=740&lines=I+architect+and+tune+agentic+workflows;Automating+hard+performance+problems;Building+and+learning+with+Grok)](https://github.com/DDougan777)
 
-**Database Administrator · Agentic Systems · SRE**
+**Database Administrator · Agentic Workflows · Performance Automation**
 
 Glendale, Arizona
 
@@ -20,31 +20,21 @@ Glendale, Arizona
 
 </div>
 
-I spent twenty-plus years keeping systems up — databases, identity, pipelines, alerting — then made a hard turn: I started building the agents that do that work. I architect and tune agentic workflows with GitHub Copilot and custom agents, wire them together with PowerShell and Azure DevOps pipelines that validate and test before anything ships, and drop in Python where it's the right tool. And I own the outcome. Long days. First principles. No hand-waving.
+I'm a builder who architects and tunes agentic workflows, automates hard performance problems, and keeps going deeper on how models and agents reason. More than twenty years in IT — databases, systems, and delivery — and a hard turn toward agentic work, now across a fleet of 7,000+ Azure SQL databases. I own the outcome. Long days. First principles. No hand-waving.
 
-## What I'm building now
+## What I'm working on now
 
-- **A Grok agent fleet** — personal automation bots running on Grok, including paper-trading and grant-hunting agents, with more on the way. These are projects in progress; I'll share what I can when it's ready.
-  <!-- TODO: link to public Grok agent / automation repos -->
-- **A hands-free Grok voice assistant** — a voice-first Grok assistant I'm building on Fedora, packaged in Podman containers. In progress.
-  <!-- TODO: link to the voice assistant repo when it can be public -->
-- **SRE agents and workflows** — at work I use Azure SRE Agent heavily and build custom agents in VS Code. I'm turning operational knowledge into automation that watches, diagnoses, and helps run production systems.
-- **n8n → Obsidian** — automations that send context into a knowledge base I can actually use.
-- **Web and side projects** — including a Python site built on the Bottle framework, plus more AI work I'll publish as it becomes public.
-  <!-- TODO: link to the Bottle site and other public repos -->
-
-## Highlights
-
-**Agentic SQL Server stored procedure tuning**
-<br />
-A production system I built to tune SQL Server stored procedures, driven by GitHub Copilot agents and orchestrated through Azure DevOps: 100+ scripts, largely PowerShell with ADO.NET talking directly to SQL Server, and 10 pipelines that validate, test, and deliver improvements. This is correctness-sensitive work — a bad change hits customers. The workflow has saved the company thousands and improved customer experience.
-<!-- TODO: link to a repo, write-up, or demo if/when this can be public -->
+- **Designing and tuning agent workflows** — building personal systems, then tightening how they reason, where they stall, and how they get better over time.
+- **Going deeper** — studying how models and agents learn and make decisions, and folding that back into the way I design.
+- **Knowledge bases** — capturing context and feeding it back into the work, so useful detail isn't lost.
+- **A personal agent fleet** — AI agents I run for myself across finance, business ideas, and AI strategy.
+- **Home lab** — experimenting at home, including a hands-free voice assistant on Linux.
 
 ## How I work
 
-- **Ownership.** I don't throw work over the wall. I take operational problems from first principles through to a system that holds up in production.
-- **Automation over heroics.** Alerting, pipelines, and agents should absorb the toil. People should handle the exceptions.
-- **Verify, then ship.** The systems I build test and validate before they deliver. Inaccurate state has real-world consequences.
+- **Ownership.** I don't throw work over the wall. I take hard problems from first principles through to a system that holds up.
+- **Automation over heroics.** Agents and automation should absorb the toil. People should handle the exceptions.
+- **Verify, then ship.** The systems I build are checked before they deliver. Inaccurate results have real-world consequences.
 - **Long days, high agency.** I put in twelve-hour days building things that used to be done by hand — or not done at all.
 
 ## Tech stack
@@ -63,7 +53,7 @@ A production system I built to tune SQL Server stored procedures, driven by GitH
 ![Query Store / Plan Tuning](https://img.shields.io/badge/Query%20Store%20%2F%20Plan%20Tuning-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Azure SQL](https://img.shields.io/badge/Azure%20SQL-005C83?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Cosmos DB](https://img.shields.io/badge/Cosmos%20DB-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Kusto (KQL)](https://img.shields.io/badge/Kusto%20%28KQL%29-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Kusto / KQL](https://img.shields.io/badge/Kusto%20%2F%20KQL-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=white)
 ![SSIS / Data Factory](https://img.shields.io/badge/SSIS%20%2F%20Data%20Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
@@ -78,10 +68,10 @@ A production system I built to tune SQL Server stored procedures, driven by GitH
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Azure Functions / Logic Apps](https://img.shields.io/badge/Azure%20Functions%20%2F%20Logic%20Apps-0062AD?style=flat-square&logo=azurefunctions&logoColor=white)
 
-**SRE & Observability**  
-![Azure SRE Agent](https://img.shields.io/badge/Azure%20SRE%20Agent-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+**Observability**  
 ![Azure Monitor / Log Analytics](https://img.shields.io/badge/Azure%20Monitor%20%2F%20Log%20Analytics-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Application Insights](https://img.shields.io/badge/Application%20Insights-68217A?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure SRE Agent](https://img.shields.io/badge/Azure%20SRE%20Agent-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
 **Systems & Scripting**  
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
@@ -107,7 +97,7 @@ A production system I built to tune SQL Server stored procedures, driven by GitH
 
 **AI Assistants**  
 ![Grok](https://img.shields.io/badge/Grok-000000?style=flat-square&logo=x&logoColor=white)
-![Grok Bot (agent fleet)](https://img.shields.io/badge/Grok%20Bot%20%28agent%20fleet%29-000000?style=flat-square&logo=x&logoColor=white)
+![Grok Bot / agent fleet](https://img.shields.io/badge/Grok%20Bot%20%2F%20agent%20fleet-000000?style=flat-square&logo=x&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
@@ -130,25 +120,6 @@ A production system I built to tune SQL Server stored procedures, driven by GitH
 ![Alpaca API](https://img.shields.io/badge/Alpaca%20API-FFD700?style=flat-square&logo=alpaca&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
 
-## Experience
-
-**Database Administrator** — InEight Inc., Scottsdale, AZ
-<br />
-*July 2019 – Present*
-
-On the Development Operations team. I administer Azure SQL databases, virtual machines, and Azure AD across multiple domains; build and maintain pipelines and deployments in Azure DevOps; automate day-to-day cloud operations; and manage operational alerting. This is the seat where I started shipping agentic SRE workflows into real production work.
-
-**Systems Administrator** — InEight Inc.
-<br />
-*August 2017 – July 2019*
-
-Office 365, Azure AD, on-premises Active Directory, VMware ESXi, SCCM, and automation scripting, plus incident and request handling against service-level agreements.
-
-**Earlier roles**
-- **Technical Support Specialist 2**, Cable ONE (2014–2017) — business and residential support, plus internal tooling, including a multi-functional operations tool called Elements
-- **Loan Adjustor Specialist**, Wells Fargo (2009–2012) — built an Access database and Excel workflows used by the department for loss-mitigation tracking and underwriting
-- **Systems Administrator**, Maricopa Mortgage (2002–2008) — on-site and remote systems support, training, and administration
-
 ## Certifications
 
 <div align="center">
@@ -169,6 +140,35 @@ Office 365, Azure AD, on-premises Active Directory, VMware ESXi, SCCM, and autom
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DDougan777&layout=compact&hide_border=true)
 
 </div>
+
+## Experience
+
+### What I do now
+
+I identify, architect, and engineer solutions for complex database administration across a fleet of 7,000+ Azure SQL databases.
+
+- **Agent-based stored procedure tuning** — I designed and built this workflow end to end, and I keep tuning the agents over time.
+- **Performance testing automation** — company-wide, across multiple teams: load and stress testing, regression testing before releases, and baselines and comparisons between builds. I use Azure's tooling, Azure DevOps, and a range of languages to get it done.
+- **Strategy and delivery** — I architect testing strategies, run work in parallel while maintaining layers of knowledge bases, and take solutions through deep analysis, review, and packaging.
+- **Outcomes** — faster queries and lower resource use, fewer performance incidents, time back for engineering teams, a better customer experience, and measurable cost savings.
+- **Leadership and reliability** — mentoring and training others, database reliability and on-call, migrations and cloud moves, and cross-team process improvements.
+
+**Database Administrator** — InEight Inc., Scottsdale, AZ
+<br />
+*July 2019 – Present*
+
+On the Development Operations team. I administer Azure SQL databases, virtual machines, and Azure AD across multiple domains, and I build and maintain pipelines and deployments in Azure DevOps.
+
+**Systems Administrator** — InEight Inc.
+<br />
+*August 2017 – July 2019*
+
+Office 365, Azure AD, on-premises Active Directory, VMware ESXi, SCCM, and automation scripting, plus incident and request handling against service-level agreements.
+
+**Earlier roles**
+- **Technical Support Specialist 2**, Cable ONE (2014–2017) — business and residential support, plus internal tooling, including a multi-functional operations tool called Elements
+- **Loan Adjustor Specialist**, Wells Fargo (2009–2012) — built an Access database and Excel workflows used by the department for loss-mitigation tracking and underwriting
+- **Systems Administrator**, Maricopa Mortgage (2002–2008) — on-site and remote systems support, training, and administration
 
 ## Contact
 
