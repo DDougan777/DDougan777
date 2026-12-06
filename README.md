@@ -20,7 +20,7 @@ Glendale, Arizona
 
 </div>
 
-I spent twenty-plus years keeping systems up — databases, identity, pipelines, alerting — then made a hard turn: I started building the agents that do that work. I design and tune agentic systems in Python, run them through pipelines that validate and test before they deliver, and I own the outcome. Long days. First principles. No hand-waving.
+I spent twenty-plus years keeping systems up — databases, identity, pipelines, alerting — then made a hard turn: I started building the agents that do that work. I architect and tune agentic workflows with GitHub Copilot and custom agents, wire them together with PowerShell and Azure DevOps pipelines that validate and test before anything ships, and drop in Python where it's the right tool. And I own the outcome. Long days. First principles. No hand-waving.
 
 ## What I'm building now
 
@@ -30,14 +30,14 @@ I spent twenty-plus years keeping systems up — databases, identity, pipelines,
   <!-- TODO: link to the voice assistant repo when it can be public -->
 - **SRE agents and workflows** — at work I use Azure SRE Agent heavily and build custom agents in VS Code. I'm turning operational knowledge into automation that watches, diagnoses, and helps run production systems.
 - **n8n → Obsidian** — automations that send context into a knowledge base I can actually use.
-- **Python and AI projects** — additional work I'll publish as it becomes public.
-  <!-- TODO: link to public AI / Python project repos -->
+- **Web and side projects** — including a Python site built on the Bottle framework, plus more AI work I'll publish as it becomes public.
+  <!-- TODO: link to the Bottle site and other public repos -->
 
 ## Highlights
 
 **Agentic SQL Server stored procedure tuning**
 <br />
-A production system I built to tune SQL Server stored procedures: 100+ scripts and 10 pipelines that validate, test, and deliver improvements. This is correctness-sensitive work — a bad change hits customers. The workflow has saved the company thousands and improved customer experience.
+A production system I built to tune SQL Server stored procedures, driven by GitHub Copilot agents and orchestrated through Azure DevOps: 100+ scripts, largely PowerShell with ADO.NET talking directly to SQL Server, and 10 pipelines that validate, test, and deliver improvements. This is correctness-sensitive work — a bad change hits customers. The workflow has saved the company thousands and improved customer experience.
 <!-- TODO: link to a repo, write-up, or demo if/when this can be public -->
 
 ## How I work
@@ -49,16 +49,57 @@ A production system I built to tune SQL Server stored procedures: 100+ scripts a
 
 ## Tech stack
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Azure SQL](https://img.shields.io/badge/Azure%20SQL-005C83?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+**AI & Agents**  
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Grok / xAI API](https://img.shields.io/badge/Grok%20%2F%20xAI%20API-000000?style=flat-square&logo=x&logoColor=white)
+![Azure OpenAI / AI Foundry](https://img.shields.io/badge/Azure%20OpenAI%20%2F%20AI%20Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
+
+**Data & Databases**  
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Query Store / Plan Tuning](https://img.shields.io/badge/Query%20Store%20%2F%20Plan%20Tuning-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Azure SQL](https://img.shields.io/badge/Azure%20SQL-005C83?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Cosmos DB](https://img.shields.io/badge/Cosmos%20DB-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Kusto (KQL)](https://img.shields.io/badge/Kusto%20%28KQL%29-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=white)
+![SSIS / Data Factory](https://img.shields.io/badge/SSIS%20%2F%20Data%20Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+**Cloud, IaC & DevOps**  
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white)
+![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![ARM Templates](https://img.shields.io/badge/ARM%20Templates-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Azure Functions / Logic Apps](https://img.shields.io/badge/Azure%20Functions%20%2F%20Logic%20Apps-0062AD?style=flat-square&logo=azurefunctions&logoColor=white)
+
+**SRE & Observability**  
+![Azure SRE Agent](https://img.shields.io/badge/Azure%20SRE%20Agent-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure Monitor / Log Analytics](https://img.shields.io/badge/Azure%20Monitor%20%2F%20Log%20Analytics-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Application Insights](https://img.shields.io/badge/Application%20Insights-68217A?style=flat-square&logo=microsoftazure&logoColor=white)
+
+**Systems & Scripting**  
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![ADO.NET](https://img.shields.io/badge/ADO.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bottle](https://img.shields.io/badge/Bottle-3776AB?style=flat-square&logo=python&logoColor=white)
+![Linux / Bash](https://img.shields.io/badge/Linux%20%2F%20Bash-FCC624?style=flat-square&logo=linux&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Fedora-294172?style=flat-square&logo=fedora&logoColor=white)
 ![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Active Directory / Entra ID](https://img.shields.io/badge/Active%20Directory%20%2F%20Entra%20ID-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-555555?style=flat-square&logo=cisco&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+
+**Tools**  
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
 
 ## Experience
 
