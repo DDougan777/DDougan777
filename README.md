@@ -97,9 +97,38 @@ A production system I built to tune SQL Server stored procedures, driven by GitH
 ![Networking](https://img.shields.io/badge/Networking-555555?style=flat-square&logo=cisco&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 
-**Tools**  
+**Database Tooling**  
+![SSMS](https://img.shields.io/badge/SSMS-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Azure Data Studio](https://img.shields.io/badge/Azure%20Data%20Studio-0078D4?style=flat-square&logo=azuredataexplorer&logoColor=white)
+![Plan Explorer](https://img.shields.io/badge/Plan%20Explorer-555555?style=flat-square&logo=solarwinds&logoColor=white)
+![Redgate](https://img.shields.io/badge/Redgate-CC0000?style=flat-square&logo=redgate&logoColor=white)
+![dbatools](https://img.shields.io/badge/dbatools-0078D4?style=flat-square&logo=powershell&logoColor=white)
+![First Responder Kit / sp_Blitz](https://img.shields.io/badge/First%20Responder%20Kit%20%2F%20sp_Blitz-555555?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+
+**AI Assistants**  
+![Grok](https://img.shields.io/badge/Grok-000000?style=flat-square&logo=x&logoColor=white)
+![Grok Bot (agent fleet)](https://img.shields.io/badge/Grok%20Bot%20%28agent%20fleet%29-000000?style=flat-square&logo=x&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+**Dev Tools**  
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
+![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=flat-square&logo=windowsterminal&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
+
+**Work & Collaboration**  
+![Azure Boards](https://img.shields.io/badge/Azure%20Boards-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=flat-square&logo=servicenow&logoColor=white)
+![Microsoft Teams](https://img.shields.io/badge/Microsoft%20Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
+
+**Personal Projects**  
+![Kraken API](https://img.shields.io/badge/Kraken%20API-5741D9?style=flat-square&logo=kraken&logoColor=white)
+![Alpaca API](https://img.shields.io/badge/Alpaca%20API-FFD700?style=flat-square&logo=alpaca&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
 
 ## Experience
 
